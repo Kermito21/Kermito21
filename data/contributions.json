@@ -1,22 +1,22 @@
 {
   "username": "Kermito21",
-  "generated_at": "2026-12-30T14:32:46Z",
+  "generated_at": "2026-12-31T14:44:42Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2026-12-31"
+  },
+  "total_contributions": 7154,
+  "active_days": 269,
+  "avg_per_active_day": 26.6,
+  "current_streak": {
+    "length": 154,
+    "start": "2026-07-30",
     "end": "2026-12-30"
   },
-  "total_contributions": 7151,
-  "active_days": 268,
-  "avg_per_active_day": 26.7,
-  "current_streak": {
-    "length": 153,
-    "start": "2026-07-30",
-    "end": "2026-12-29"
-  },
   "longest_streak": {
-    "length": 153,
+    "length": 154,
     "start": "2026-07-30",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "best_day": {
     "date": "2026-09-28",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 287
+      "total": 290
     }
   ],
   "days": [
@@ -1543,10 +1543,14 @@
     },
     {
       "date": "2026-12-29",
-      "count": 7
+      "count": 9
     },
     {
       "date": "2026-12-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-31",
       "count": 0
     }
   ]
